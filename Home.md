@@ -15,7 +15,7 @@ Creation of a group of tests begins with your own class definition. This class m
 ```typescript
 class TestSet extends Test.Case { }
 ```
-During construction `Test.Case` will discover any tests contained within your class, along with a `before` and `after` function. Tests that will be discovered are marked with the [`@test`](./Test) decorator.
+During construction [`Test.Case`](./Case) will discover any tests contained within your class, along with a `before` and `after` function. Tests that will be discovered are marked with the [`@test`](./Test) decorator.
 
 ```typescript
 class TestSet extends Test.Case {
@@ -30,9 +30,9 @@ class TestSet extends Test.Case {
 
 ### Using Assertions
 
-Assert.ts provides easy to read assertions for you to use within your tests. These assertions throw an exception when not valid. You may use another source for assertions, since `Test.Case` will fail any test that does not throw an exception.
+Assert.ts provides easy to read assertions for you to use within your tests. These assertions throw an exception when not valid. You may use another source for assertions, since [`Test.Case`](./Case) will fail any test that does not throw an exception.
 
-`Assert.that` is the main inroad into asserting with Assert.ts. The `that` object is a callable, which returns an [IAssertion](./IAssertion). Similarly, `that` also contains a few base functions which allow for the creation of assertions over sets of items.
+`Assert.that` is the main inroad into asserting with Assert.ts. The [`that`](./That) object is a callable, which returns an [IAssertion](./IAssertion). Similarly, [`that`](./That) also contains a few base functions which allow for the creation of assertions over sets of items.
 
 # How Test.ts works
 When the test case is run, each test will be called via a fixture. Within this fixture, a context for each test is created. This context will be passed to the `before`, test, and `after` functions in turn. In each of these steps, the context is passed as the `this` parameter.
