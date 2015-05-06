@@ -32,7 +32,7 @@ class TestSet extends Test.Case {
 
 Assert.ts provides easy to read assertions for you to use within your tests. These assertions throw an exception when not valid. You may use another source for assertions, since `Test.Case` will fail any test that does not throw an exception.
 
-`Assert.that` is the main inroad into asserting with Assert.ts. The `that` object is a callable, which returns an [IAssertion](./IAssertion). Similarly, `this` also contains a few base functions which allow for the creation of assertions over sets of items.
+`Assert.that` is the main inroad into asserting with Assert.ts. The `that` object is a callable, which returns an [IAssertion](./IAssertion). Similarly, `that` also contains a few base functions which allow for the creation of assertions over sets of items.
 
 # How Test.ts works
 When the test case is run, each test will be called via a fixture. Within this fixture, a context for each test is created. This context will be passed to the `before`, test, and `after` functions in turn. In each of these steps, the context is passed as the `this` parameter.
