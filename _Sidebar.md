@@ -4,7 +4,7 @@
 
 ### [@skip] (./Skip)
 
-### [Case] (./Test)
+### [Case] (./Case)
 
 ## Assert.ts
 
