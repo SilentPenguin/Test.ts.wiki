@@ -1,4 +1,4 @@
-### test
+### Test
 
 ```typescript
 @test
@@ -13,7 +13,7 @@ class MyTestCase extends Test.Case {
 }
 ```
 
-### test must pass
+### Test Must Pass
 
 ```typescript
 @test.must.pass
@@ -28,7 +28,7 @@ class MyTestCase extends Test.Case {
 }
 ```
 
-### test must fail
+### Test Must Fail
 ```typescript
 @test.must.fail
 ```
@@ -37,7 +37,7 @@ Marks a method within a [`Test.Case`](./Case) as a test. For this test a pass wi
 
 ```typescript
 class MyTestCase extends Test.Case {
-    @test.must.pass
+    @test.must.fail
     test(){ }
 }
 ```
