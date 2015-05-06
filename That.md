@@ -20,7 +20,7 @@ Assert.that.all(items);
 
 ### That Any
 
-```Assert.that.any<T>(item: T[]) : IValueAssertion<T>```
+```Assert.that.any<T>(item: T[]) : ISetAssertion<T>```
 
 This method allows you to create an assertion context for arrays. Only one item must match any assertion made.
 
