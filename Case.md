@@ -2,16 +2,16 @@ The `Case` class is primarily intended to be extended and acts as the base class
 
 ### Overrides
 
-| Method   | Description                                               |
-|----------|-----------------------------------------------------------|
-| `before` | An action to perform before each test function is called. |
-| `after`  | An action to perform on the completion of a test.         |
+| Method        | Description                                               |
+|---------------|-----------------------------------------------------------|
+| `before`      | An action to perform before each test function is called. |
+| `after`       | An action to perform on the completion of a test.         |
 
 ### Methods
 
-| Method   | Description                                               |
-|----------|-----------------------------------------------------------|
-| `run`    | Runs all tests.                                           |
+| Method        | Description                                               |
+|---------------|-----------------------------------------------------------|
+| `run(): void` | Runs all tests.                                           |
 
 ### Example Usage
 
