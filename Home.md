@@ -10,7 +10,7 @@ Then you can easily import it into your typescript code as required, and referen
 
 ## Getting Started
 ### Writing a test case
-Creation of a group of tests begins with your own class definition. This class must inherit (`Test.Case`)[./Case].
+Creation of a group of tests begins with your own class definition. This class must inherit [`Test.Case`](./Case).
 
 ```typescript
 class TestSet extends Test.Case { }
