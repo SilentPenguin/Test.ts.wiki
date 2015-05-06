@@ -10,4 +10,8 @@
 
 ### [That] (./That)
 
+### [IValueAssertion] (./IValueAssertion)
+
+### [ISetAssertion] (./ISetAssertion)
+
 ### [IAssertion] (./IAssertion)
