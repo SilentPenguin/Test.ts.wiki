@@ -4,7 +4,7 @@
 false(): void;
 ```
 
-Assesses weither the values provided to the assertion are false-sy. Throws an exception if this is not the case.
+Assesses whether the values provided to the assertion are false-sy. Throws an exception if this is not the case.
 
 ```Typescript
 var item: number = 5;
