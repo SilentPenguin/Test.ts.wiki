@@ -4,14 +4,14 @@ The `Case` class is primarily intended to be extended and acts as the base class
 
 | Method        | Description                                               |
 |---------------|-----------------------------------------------------------|
-| `before`      | An action to perform before each test function is called. |
-| `after`       | An action to perform on the completion of a test.         |
+| `before(): void` | An action to perform before each test function is called. |
+| `after(): void` | An action to perform on the completion of a test.       |
 
 ### Methods
 
 | Method        | Description                                               |
 |---------------|-----------------------------------------------------------|
-| `run(): void` | Runs all tests.                                           |
+| `run(): boolean` | Runs all tests contained in this case. Returns true if all tests pass |
 
 ### Example Usage
 
