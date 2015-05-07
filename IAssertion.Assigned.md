@@ -8,7 +8,7 @@ Assesses whether assigned the values provided to the assertion are assigned. Thr
 
 ```Typescript
 var item: number = null;
-var items: number = [5, item];
+var items: number[] = [5, item];
 Assert.that(item).is.assigned(); //fails
 Assert.that.any(items).are.assigned(); //passes
 Assert.that.all(items).are.assigned(); //fails
