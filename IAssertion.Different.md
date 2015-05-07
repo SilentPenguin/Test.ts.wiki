@@ -1,4 +1,4 @@
-### Different To
+### Different From
 
 ```Typescript
 different.from(value: T): void;
