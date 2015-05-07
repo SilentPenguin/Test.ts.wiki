@@ -7,11 +7,18 @@ The `Case` class is primarily intended to be extended and acts as the base class
 | `before(): void` | An action to perform before each test function is called. |
 | `after(): void` | An action to perform on the completion of a test.       |
 
+### Properties
+
+| Property                | Description                                     |
+|-------------------------|-------------------------------------------------|
+| `name: string`          | Contains the name of this test set.             |
+
 ### Methods
 
-| Method        | Description                                               |
-|---------------|-----------------------------------------------------------|
-| `run(): boolean` | Runs all tests for this case. Returns true if all tests pass |
+| Method                  | Description                                     |
+|-------------------------|-------------------------------------------------|
+| `run(): boolean` | Runs all tests for this case. Returns true if all tests pass. |
+| `result(): IResult[]`   | Returns the results of all tests.               |
 
 ### Example Usage
 
