@@ -8,7 +8,7 @@ Assesses weither the values provided to the assertion are false-sy. Throws an ex
 
 ```Typescript
 var item: number = 5;
-var items: number = [5, 0];
+var items: number[] = [5, 0];
 Assert.that(item).is.false(); //fails
 Assert.that.all(items).are.false(); //fails
 Assert.that.any(items).are.false(); //passes
