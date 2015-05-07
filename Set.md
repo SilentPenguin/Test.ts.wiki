@@ -5,4 +5,4 @@
 | Method                  | Description                                     |
 |-------------------------|-------------------------------------------------|
 | `add(test: IRun): void` | Adds a test set, or test case to the set.       |
-| `run(): void`           | Runs all tests contained in this set.           |
+| `run(): boolean`        | Runs all tests contained in this set. Returns true if all tests pass |
