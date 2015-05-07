@@ -9,7 +9,7 @@ Assesses assigned the values provided to the assertion is assigned. Throws an ex
 ```Typescript
 var item: number = null;
 var items: number = [5, item];
-Assert.that(item).assigned(); //fails
+Assert.that(item).is.assigned(); //fails
 Assert.that.any(items).are.assigned(); //passes
 Assert.that.all(items).are.assigned(); //fails
 ```
