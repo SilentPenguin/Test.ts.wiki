@@ -10,5 +10,6 @@ Compares the value or values provided to the assertion, with the value given in 
 var item: number = 5;
 var items: number = [5, 5];
 Assert.that(item).is.greater.than(4); //fails
-Assert.that.all(items).are.greater.than(5); //passes
+Assert.that.any(items).are.greater.than(5); //fails
+Assert.that.all(items).are.greater.than(6); //passes
 ```
