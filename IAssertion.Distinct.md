@@ -1,4 +1,4 @@
-### Distinct To
+### Distinct From
 
 ```Typescript
 distinct.from(value: T): void;
