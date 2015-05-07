@@ -8,7 +8,7 @@ Compares the value or values provided to the assertion, with the value given in 
 
 ```Typescript
 var item: number = 5;
-var items: number = [5, 5];
+var items: number[] = [5, 5];
 var object: any = { };
 Assert.that(item).is.exact.to(4); //fails
 Assert.that.all(items).are.exact.to(5); //passes
