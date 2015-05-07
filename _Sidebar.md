@@ -22,7 +22,7 @@
 - [equal] (./IAssertion.Equal)
 - [exact] (./IAssertion.Exact)
 - [different] (./IAssertion.Different)
-- [distinct] (./IAssertion.Equal)
+- [distinct] (./IAssertion.Distinct)
 - [greater] (./IAssertion.Greater)
 - [less] (./IAssertion.Less)
 - [true] (./IAssertion.True)
