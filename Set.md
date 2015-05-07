@@ -1,0 +1,8 @@
+`Test.Set` is a collection of `Test.Set` and [`Test.Case`](./Case) objects, which can be run. For each item added, it's `run(): void` is called. Since add accepts both sets and cases, it can be used to structure your tests.
+
+### Methods
+
+| Method                  | Description                                     |
+|-------------------------|-------------------------------------------------|
+| `add(test: IRun): void` | Adds a test set, or test case to the set.       |
+| `run(): void`           | Runs all tests contained in this set.           |
