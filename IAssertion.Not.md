@@ -4,7 +4,7 @@
 .not: IAssertion;
 ```
 
-Returns an object which reverses the effect of the IAssertion, any pass will now fail, and any fail will now pass.
+Returns an object which reverses the effect of the IAssertion. Any pass will now fail, and any fail will now pass.
 
 ```Typescript
 var item: number = 5;
