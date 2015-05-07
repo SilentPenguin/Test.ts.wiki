@@ -1,4 +1,4 @@
-### Different To
+### Greater Than
 
 ```Typescript
 greater.than(value: T): void;
