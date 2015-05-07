@@ -11,7 +11,7 @@ The `Case` class is primarily intended to be extended and acts as the base class
 
 | Method        | Description                                               |
 |---------------|-----------------------------------------------------------|
-| `run(): boolean` | Runs all tests contained in this case. Returns true if all tests pass |
+| `run(): boolean` | Runs all tests for this case. Returns true if all tests pass |
 
 ### Example Usage
 
