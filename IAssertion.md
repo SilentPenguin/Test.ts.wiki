@@ -1,4 +1,4 @@
-```IAssertion<T>``` is the interface for which all possible assertions are attached.
+```IAssertion<T>``` is the interface for which all possible assertions are attached. When an assertion is made that fails, an `Error` object will be thrown, with an error message that will resemble the assertion.
 
 ### Queries
 Queryies are a mixture of properties and methods
