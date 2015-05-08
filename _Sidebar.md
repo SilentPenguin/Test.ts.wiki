@@ -10,6 +10,8 @@
 
 ### [IResult] (./IResult)
 
+### [State] (./State)
+
 ## Assert.ts
 
 ### [That] (./That)
