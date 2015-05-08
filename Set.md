@@ -13,3 +13,20 @@
 | `add(test: IRun): void` | Adds a test set, or test case to the set.       |
 | `run(): boolean`        | Runs all tests contained in this set. Returns true if all tests pass. |
 | `result(): IResult[]`   | Returns the results of all tests.               |
+
+### Example
+
+```typescript
+class MyTestSet extends Test.Set
+{
+    testSomething: MyTestOfSomething = new MyTestOfSomething();
+}
+
+var myTests: Test.ISet = new MyTestSet();
+myTests.add(new MyTestOfSomethingElse());
+
+if (!myTests.run())
+{
+    alert("oh dear");
+}
+```
