@@ -8,6 +8,8 @@
 
 ### [Case] (./Case)
 
+### [IResult] (./IResult)
+
 ## Assert.ts
 
 ### [That] (./That)
