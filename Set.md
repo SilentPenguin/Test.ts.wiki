@@ -1,10 +1,10 @@
-`Test.Set` is a collection of `Test.Set` and [`Test.Case`](./Case) objects, which can be run. For each item added, it's `run(): void` is called. Since add accepts both sets and cases, it can be used to structure your tests.
+`Test.Set` is intended to be added to by extending it into your own classes. At construction, any sets and cases will be discovered on the object, and included. For each item added, it's `run(): boolean` is called. `Test.Set` can also be used a container, and new cases can be added using .add().
 
 ### Properties
 
 | Property                | Description                                     |
 |-------------------------|-------------------------------------------------|
-| `name: string`          | Contains the name of this test set.             |
+| `name: string`          | The name for this test set.                     |
 
 ### Methods
 
