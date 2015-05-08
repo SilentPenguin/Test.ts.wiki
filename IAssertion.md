@@ -1,4 +1,6 @@
-```IAssertion<T>``` is the interface for which all possible assertions are attached. When an assertion is made that fails, an `Error` object will be thrown, with an error message that will resemble the assertion.
+```IAssertion<T>``` is the interface for which all possible assertions are attached.
+
+When an assertion is made that fails, an `Error` object will be thrown. That error will contain a message that resembles the assertion attempted, for example: `Assert.that({"test":true}).is.equal.to(5)`
 
 ### Queries
 Queryies are a mixture of properties and methods
