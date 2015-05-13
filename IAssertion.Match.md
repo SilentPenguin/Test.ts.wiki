@@ -17,10 +17,12 @@ Assert.that.any(items).are.match.expression(/pass/); //passes
 ### Match Test
 
 ```Typescript
-match.test(regex: IFilter<T>): void;
+match.test(func: IFilter<T>): void;
 ```
 
 Assesses weither the values provided to the assertion for the given function return true. Throws an exception if this is not the case.
+
+`IFilter<T>` accepts the `T` value of the item to be tested. The item index and array as a whole can also be included.
 
 ```Typescript
 var item: boolean = true;
