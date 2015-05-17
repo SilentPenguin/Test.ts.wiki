@@ -36,3 +36,13 @@
 - [defined] (./IAssertion.Defined)
 - [undefined] (./IAssertion.Undefined)
 - [match] (./IAssertion.Match)
+
+## Report.ts
+
+### [Console] (./Console)
+
+### [Email] (./Email)
+
+### [Html] (./Html)
+
+### [String] (./String)
