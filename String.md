@@ -16,5 +16,5 @@ The output for this reporter is the same as console, however it will be added to
 | output()  | outputs a result without running a test. |
 
 ```typescript
-var output = new Report.Email(new MyTests).run();
+var output = new Report.String(new MyTests).run();
 ```
