@@ -6,7 +6,7 @@ Returns a string containing html text qualified with classes, rather than styles
 ###Properties
 | Property               | Description                                             |
 |------------------------|---------------------------------------------------------|
-| include: Test.State[]  | Specifies which type of test result should be included. | 
+| include: Test.State[]  | Specifies which type of test result should be included. All test result types are included by default. | 
 
 ###Methods
 | Method    | Description                              |
