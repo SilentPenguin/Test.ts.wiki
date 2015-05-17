@@ -1,5 +1,5 @@
 ```typescript
-new Report.Console(set: Test.IContainer);
+new Report.Html(set: Test.IContainer);
 ```
 Returns a string containing html text qualified with classes, rather than styles. No styles are included
 
