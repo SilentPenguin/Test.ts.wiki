@@ -1,5 +1,5 @@
 ```typescript
-new Report.Console(set: Test.IContainer);
+new Report.Email(set: Test.IContainer);
 ```
 
 Returns a string of html containing embedded style formatting suitable for inserting into an email, or onto a webpage.
