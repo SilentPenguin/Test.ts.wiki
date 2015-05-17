@@ -17,6 +17,6 @@ Prints the results of a test to the console.
 
 ```typescript
 var reporter = new Report.Console(new MyTests);
-reporter.include = [Test.State.fail]; //only displays failed tests in detail
+reporter.include = [Test.State.fail]; //only display failed tests in detail
 reporter.run();
 ```
